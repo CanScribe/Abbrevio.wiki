@@ -22,7 +22,7 @@ The `#{dateTime}` variable is replaced by the current date and time. The format 
 
 ## #{dateTime:<format>}
 The `#{dateTime:<format>}` variable is replaced by the current date and/or time in with a formatting specified by 
-_\<params\>_ . For translatable portions (for instance the day of the week), the language used is the system language.
+_\<format\>_ . For translatable portions (for instance the day of the week), the language used is the system language.
 
 **todo**: document the format parameter.
 
