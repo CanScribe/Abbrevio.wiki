@@ -13,16 +13,7 @@ A variable can also have a parameter. In that case, the series of letters is fol
 - Variables are case sensitive. `#{dateTime}` is a valid variable, but `#{datetime}` and `#{DateTime}` are not.
 - Extra white spaces are not allowed. `#{ dateTime }` is not a valid variable.
 - If a variable is not recognized, it will not be replaced or removed.
-- If you need to use `{` and `\` in the parameters, you must 'escape' by using `\{` and `\\`, respectively.
-
-## Simple variable
-
-A simple variable 
-
-## Variable with a parameter
-
-
-
+- To use the `}` and `\` characters in a variable, you must 'escape' them by using `\{` and `\\`, respectively.
 
 # List of available variables
 
