@@ -4,6 +4,24 @@ Variables are specially formatted text elements that can be placed in the substi
 
 # Format
 
+A variable is a piece of text enclosed between `#{` and `}`. In its simplest form, the text for a variable is a simple series of letters, the **variable name**,  such as `#{dateTime}` and `#{time}`. 
+
+A variable can also have a parameter. In that case, the series of letters is followed by a `:`, then by a character string, the **parameter**. The content of the parameter string depends on the variable name. For instance, in the `#{combo:xxcn}` the parameter `xxcn` must be the shortcut of another combo.
+
+# Rules
+
+- Variables are case sensitive. `#{dateTime}` is a valid variable, but `#{datetime}` and `#{DateTime}` are not.
+- Extra white spaces are not allowed. `#{ dateTime }` is not a valid variable.
+- If a variable is not recognized, it will not be replaced or removed.
+- If you need to use `{` and `\` in the parameters, you must 'escape' by using `\{` and `\\`, respectively.
+
+## Simple variable
+
+A simple variable 
+
+## Variable with a parameter
+
+
 
 
 # List of available variables
@@ -20,11 +38,14 @@ The `#{time}` variable is replaced by the current time. The format and language 
 ## #{dateTime}
 The `#{dateTime}` variable is replaced by the current date and time. The format and language used depends on the system's region and language settings.
 
-## #{dateTime:<format>}
+## #{dateTime:}
 The `#{dateTime:<format>}` variable is replaced by the current date and/or time in with a formatting specified by 
 _\<format\>_ . For translatable portions (for instance the day of the week), the language used is the system language.
 
-**todo**: document the format parameter.
+**Example**: `#{dateTime:yyyy-MM-dd, HH:mm:ss.zzz}` will evaluate to `2018-01-29 20:35:12.120`.
+
+Format specification: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format string use the conventions of the Qt date and time functions. Please refer to the document of the [QDateTime::toString()](http://doc.qt.io/qt-5/qdatetime.html#toString) function of Qt for a complete list of available format options.
+ 
 
 ## #{combo:}
 The `#{combo:<comboText>}` variable is replace by the substitution text of the combo defined by the parameter _\<comboText\>_. For example, if you have a combo `xxfn` with the substitution text `John Fitzgerald`, and another combo `xxln` with the substitution text `Kennedy`, you can create a third combo `xxname` with the substitution text `#{combo:xxfn} #{combo:xxln}`, which will give you `John Fitzgerald Kennedy` as a result.
