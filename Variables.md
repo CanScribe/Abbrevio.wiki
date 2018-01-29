@@ -4,21 +4,21 @@ Variables are specially formatted text elements that can be placed in the substi
 
 # Format
 
-A variable is a piece of text enclosed between `#{` and `}`. In its simplest form, the text for a variable is a simple series of letters, the **variable name**,  such as `#{dateTime}` and `#{time}`. 
+A variable is a piece of text enclosed between `#{` and `}`. In its simplest form, the text for a variable is a series of letters, the **variable name**,  such as `#{dateTime}` and `#{time}`. 
 
-A variable can also have a parameter. In that case, the series of letters is followed by a `:`, then by a character string, the **parameter**. The content of the parameter string depends on the variable name. For instance, in the `#{combo:xxcn}` the parameter `xxcn` must be the shortcut of another combo.
+A variable can also have a parameter. In that case, the variable name is followed by a `:`, then by a character string, the **parameter**. The content of the parameter string depends on the variable name. For instance, in the `#{combo:xxcn}` the parameter `xxcn` must be the shortcut of another combo.
 
 # Rules
 
 - Variables are case sensitive. `#{dateTime}` is a valid variable, but `#{datetime}` and `#{DateTime}` are not.
 - Extra white spaces are not allowed. `#{ dateTime }` is not a valid variable.
 - If a variable is not recognized, it will not be replaced or removed.
-- To use the `}` and `\` characters in a variable, you must 'escape' them by using `\{` and `\\`, respectively.
+- To use the `}` and `\` characters in a variable, you must 'escape' them by using `\{` and `\\`, respectively. Any other use of the `\` character will lead to undetermined results.
 
 # List of available variables
 
 ## #{clipboard}
-The `#{clipboard}` variable is replaced by the text currently stored in the system clipboard. If the clipboard contains rich text, the formatting is lost. If the clipboard is empty or does contains anything other than text (for instance an image or any other form of binary data), the variable is simply ignored.
+The `#{clipboard}` variable is replaced by the text currently stored in the system clipboard. If the clipboard contains rich text, the formatting is lost. If the clipboard is empty or contains anything other than text (an image or another form of binary data), the variable is simply ignored.
 
 ## #{date}
 The `#{date}` variable is replaced by the current date. The format and language used depends on the system's region and language settings.
@@ -30,8 +30,7 @@ The `#{time}` variable is replaced by the current time. The format and language 
 The `#{dateTime}` variable is replaced by the current date and time. The format and language used depends on the system's region and language settings.
 
 ## #{dateTime:}
-The `#{dateTime:<format>}` variable is replaced by the current date and/or time in with a formatting specified by 
-_\<format\>_ . For translatable portions (for instance the day of the week), the language used is the system language.
+The `#{dateTime:<format>}` variable is replaced by the current date and/or time formatted according the content of the parameter _\<format\>_ . For translatable portions (for instance the day of the week), the language used is the system language.
 
 **Example**: `#{dateTime:yyyy-MM-dd, HH:mm:ss.zzz}` will evaluate to `2018-01-29 20:35:12.120`.
 
