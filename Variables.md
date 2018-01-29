@@ -35,7 +35,7 @@ _\<format\>_ . For translatable portions (for instance the day of the week), the
 
 **Example**: `#{dateTime:yyyy-MM-dd, HH:mm:ss.zzz}` will evaluate to `2018-01-29 20:35:12.120`.
 
-Format specification: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format string use the conventions of the Qt date and time functions. Please refer to the document of the [QDateTime::toString()](http://doc.qt.io/qt-5/qdatetime.html#toString) function of Qt for a complete list of available format options.
+**Format specification**: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format paramater uses the conventions of the Qt date and time functions. Please refer to the documentation for the [QDateTime::toString()](http://doc.qt.io/qt-5/qdatetime.html#toString) function of Qt for a complete list of available format options.
  
 
 ## #{combo:}
