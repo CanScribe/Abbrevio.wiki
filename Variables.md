@@ -1,6 +1,10 @@
 # Definition
 
 Variables are specially formatted text elements that can be placed in the substitution text of a combo. Every time Beeftext perform a combo substitution, the content of each variable is evaluated and the variable is replaced by the result of this evaluation.
+## Example
+
+Using variables, the substitution text `#{dateTime:yyyy-MM-dd}, #{combo:xxc}, Switzerland` can expand to `2018-01-30, Lausanne, Switzerland`, provided you have already defined a comb `xxc` that expands to `Lausanne`.
+
 
 # Format
 
