@@ -12,7 +12,7 @@ Beeftext is made for you. Beeftext allows you to define **combos**. A combo asso
 
 ## Beeftext is open-source
 
-Text substitution tools are not new. Beeftext exists because on the Windows platform, the existing solutions are either expensive, closed-source, unmaintained, complex to setup, or any combination of these. **Beeftext is free** - as in free beer - and contains **no ads or malware**.
+Text substitution tools are not new. Beeftext exists because on the Windows platform, the existing solutions are either expensive, closed-source, unmaintained, complex to setup, or any combination of these. **Beeftext is free** - as in free beer - and contains **no ad or malware**.
 
 You can verify that because **Beeftext is open-source**. The source code for the application, its installer, and even this web page is hosted on [GitHub](https://github.com/xmichelo/Beeftext).
 
