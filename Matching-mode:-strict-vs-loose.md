@@ -8,7 +8,7 @@ First, here is the raw definition of **loose matching**:
 
 Let's illustrate the explanation with an simple example. You have find a nice Unicode arrow character `➜` that you often use, so you decide to create a handy Beeftext combo:
 
-[[/assets/images/rarrCombo.png|A sample Combo]]
+[[/assets/images/RightArrowCombo.png|A sample Combo]]
 
 Now imagine we want to type the following text using your new combo: 
 
@@ -21,16 +21,29 @@ With this limited input, Beeftext does its best to determine when you are actual
 
 - Beeftext builds a *search string*. Lets call it *searchStr* Every time you type a printable character, it is added at the end of *searchStr*, then Beeftext checks in the combo list if *searchStr* matches a combo keyword. If so, the combo is triggered, i.e. the replacement occurs, and *searchStr* is reset to an empty string.
 - If you press `Backspace`, the last character of *searchStr* is deleted.
-- If you press `Space`, `Return`, or any non-printable character such as `Escape`, `Delete` and arrow keys, *searchStr* is reset. In Beeftext terminology, these characters are called **Combo-breakers**. Note that modifier keys such as `Control`, `Windows`, `Alt` and `Shift` are not considered to be combo-breakers.
+- If you press `Space`, `Return`, or any non-printable character such as `Escape`, `Delete` and arrow keys, *searchStr* is reset. In Beeftext terminology, these characters are called **combo-breaking keys**. Note that modifier keys such as `Control`, `Windows`, `Alt` and `Shift` are not considered to be combo-breakers.
 -If you perform a mouse click, *searchStr* is reset. This prevents the triggering of a combo when you type the first characters of a keyword, click in another window, then type the remaining characters of the keyword.
 
 ## Strict matching
 
-With **strict matching**, which is the only available behavior in versions prior to 1.4, typing `First==>Second` will not trigger the combo, because when Beeftext is matching *searchStr* with the entire keywords. So when you type `First==>`, it does not match the keyword `==>`. 
+With **strict matching**, which is the only available behavior in versions prior to 1.4, typing `First==>Second` **will not** trigger the combo, because when Beeftext checking for matching combo, it will check if `searchStr` is identical to a keyword. When you type `First==>`, it does not match `==>`. 
 
-To trigger the combo, you have to type a **combo-breaking character** such as `Escape` between the `t` and the first `=`.
-
-## Loose matching
-With **loose matching**, which can be enabled on a per-combo basis starting with Beeftext v1.4, typing `First==>Second` will trigger the combo, because in that mode Beeftext will consider that `searchStr` matches a combo the if the combo keyword ends with `searchStr`, and `First==>` ends with `==>`.
+To trigger the combo, you have to type a **combo-breaking key** such as `Escape` between the `t` and the first `=`.
 
 ## Loose matching
+With **loose matching**, which can be enabled on a per-combo basis starting with Beeftext v1.4, typing `First==>Second` **will** trigger the combo, because in that mode Beeftext will consider that `searchStr` matches a combo the if the combo keyword ends with `searchStr`, and `First==>` ends with `==>`.
+
+## Enabling loose matching
+
+New combos use **strict matching** by default. It is the recommended matching mode, because it minimizes the possibility of triggering a combo by mistake. 
+
+To enable **loose matching** for a combo, you can change the value of the *Matching* drop-down menu in the `New/Edit Combo` dialog.
+
+[[/assets/images/MatchingComboBox.png|The Matching drop-down menu]]
+
+You can also use the `Combos` menu to change the matching mode for all the selected combos at once.
+
+[[/assets/images/ComboMenuMatchingMode.png|The Matching Mode entry in the Combos menu]]
+
+
+
