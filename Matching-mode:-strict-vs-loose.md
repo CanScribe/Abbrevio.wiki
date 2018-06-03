@@ -15,7 +15,7 @@ Now imagine we want to type the following text using your new combo:
 `First➜Second`
 
 ## How combos keyword are detected.
-In order to work everywhere, Beeftext's knowledge of your interactions with the system is very limited. The application is informed of the keyboard keys you hit, of mouse click events, and it sometimes checks what the currently application is. Beeftext has absolutely no knowledge of any text cursor position, and never knows which UI element inside an application is active. 
+In order to work everywhere, Beeftext's knowledge of your interactions with the system is very limited. The application is informed of the keyboard keys you hit, of mouse click events, and it sometimes checks what the currently active application is. Beeftext has absolutely no knowledge of any text cursor position, and never knows which UI element inside an application is active. 
 
 With this limited input, Beeftext does its best to determine when you are actually typing the keyword that is going to trigger a combo. The method is the following:
 
