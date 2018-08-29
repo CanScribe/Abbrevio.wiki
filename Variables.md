@@ -48,3 +48,6 @@ During the evaluation of a `#{combo:}`, variables within the sub-combos are also
 
 ## #{cursor}
 The `#{cursor}` variable is a special variable. It is not evaluated. It is removed, but it determines the the position of the text cursor at the end of the substitution. If multiples occurrences of the `#{cursor}` are found, only the on first is used to determine the final position of the text cursor.
+
+# Context menu
+All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
