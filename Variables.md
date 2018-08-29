@@ -51,3 +51,5 @@ The `#{cursor}` variable is a special variable. It is not evaluated. It is remov
 
 # Context menu
 All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
+
+[[/assets/images/VariablesMenu.png|The Insert Variable context menu|alt=The 'Insert variable' context menu]]
