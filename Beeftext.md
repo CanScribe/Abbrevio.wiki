@@ -1,5 +1,3 @@
-# Beeftext
-
 ## Beeftext makes your typing life easier
 
 Are you tired of repeatedly typing the same text over and over again?
