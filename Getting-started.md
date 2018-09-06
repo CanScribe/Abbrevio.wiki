@@ -48,7 +48,7 @@ Once the *New Combo* dialog appears, we can fill it as illustrated in the screen
 
 We already know the values we want for the keyword and the snippet. Let's review the other fields in the dialog:
 
-- **Description**: An informative description of the combo. This field is optional.
+- **Name**: An informative description of the combo. This field is optional.
 - **Group**: All combo must belong to exactly one group. Beeftext creates a *Default Group* if no other group exist. You can assign your combo to an existing group or create a new one using the `New` button.
 - **Matching**: The matching mode is an advanced feature of Beeftext. Unless you really know what you are doing, you should set the value to `Strict`. For more information about matching mode, see the [[dedicated wiki page|Matching-mode]].
 
