@@ -44,7 +44,7 @@ To create a combo, we need to invoke to *New Combo* dialog. There are several wa
 
 Once the *New Combo* dialog appears, we can fill it as illustrated in the screenshot below:
 
-[[/assets/images/NewComboDialog.png|alt="The New Combo dialog"]]
+[[/assets/images/NewComboDialog.png|alt=The New Combo dialog]]
 
 We already know the values we want for the keyword and the snippet. Let's review the other fields in the dialog:
 
@@ -58,7 +58,7 @@ Once every field is properly filled, click the `OK` button to create the combo.
 
 Our combo is ready to use. Let's try it. Open your favorite email client, and type `btem`. You will hear a beep (unless you have disabled it in the *Preferences* dialog), and the keyword will be replaced by the signature snippet.
 
-[[/assets/images/ComboSubstitutionExample.gif|alt="Combo substitution example"]]
+[[/assets/images/ComboSubstitutionExample.gif|alt=Combo substitution example]]
 
 Our introduction is now complete. Feel free to browse this wiki to learn more about Beeftext.
 
