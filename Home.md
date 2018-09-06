@@ -20,9 +20,6 @@ To perform its job and be able to work everywhere, Beeftext 'listens' to your ke
 
 ## Beeftext is young
 
-Beeftext is still in an early phase of its development. Bugs can occur and the author will do his best to fix them. Do not hesitate to report them in the [issue tracker](https://github.com/xmichelo/Beeftext/issues) on our [GitHub project page](https://github.com/xmichelo/Beeftext). A lot of new features are planned for future releases, including:
-
-- Combo categories.
-- Rich text support.
+Beeftext is still in an early phase of its development. Bugs can occur and the author will do his best to fix them. Do not hesitate to report them in the [issue tracker](https://github.com/xmichelo/Beeftext/issues) on our [GitHub project page](https://github.com/xmichelo/Beeftext). A lot of new features are planned for future releases.
 
 You feedback is appreciated and will be extremely useful to shape the future of Beeftext. Do not hesitate to [tweet us](https://twitter.com/beeftext) your remarks, concerns and support.
