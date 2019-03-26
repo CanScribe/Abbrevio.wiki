@@ -49,6 +49,14 @@ During the evaluation of a `#{combo:}`, variables within the sub-combos are also
 ## #{cursor}
 The `#{cursor}` variable is a special variable. It is not evaluated. It is removed, but it determines the the position of the text cursor at the end of the substitution. If multiples occurrences of the `#{cursor}` are found, only the on first is used to determine the final position of the text cursor.
 
+## #{input:}
+The `#{input:<description>}` variable allow the user to interactively type text that will be inserted into a combo, using a standard message box. The text after the colon will be displayed in the input dialog. for instance, A combo containing `#{input:First name}` in the snippet will show the following message box:
+
+[[/assets/images/InputDialog.png|The input dialog]]
+
+## #{envVar:}
+The `#{envVar:<variableName>}` variable is replaced by the content of the environment variable located after the colon, e.g. `#{envVar:USERNAME} will be replaced by the login of the current Windows user.
+
 # Context menu
 All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
 
