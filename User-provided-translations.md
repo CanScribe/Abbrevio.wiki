@@ -2,9 +2,9 @@ Beeftext runs natively in English, and an official French translation is provide
 
 ### Available translations
 
-| Language | Author | Version|
-|----------|--------|------------------------|
-|[Russian](https://beeftext.org/translations/BeeftextRu.zip)|Valerij Romanovskij| 1.9|
+| Language | Author | Version | Download Link |
+|----------|--------|---------|---------------|
+| :ru: Russian|Valerij Romanovskij| 1.9|[BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip)|
 
 ### How to install a translation
 
@@ -20,6 +20,6 @@ Two reasons for that:
 1. The developer cannot evaluate the quality of the translation.
 2. The translations need to be updated every time a new version of Beeftext is released. Having to wait for all translations to be completed would delay the release of the software.
 
-### I want to translation Beeftext into my language
+### I want to translate Beeftext into my language
 
 Please get in touch with the developer to get instructions and tips.
