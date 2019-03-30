@@ -9,7 +9,7 @@ Beeftext runs natively in English, and an official French translation is provide
 ### How to install a translation
 
 1. Download the zip file for your language
-2. Unzip the archived folder and copy it to the 'translations' subfolder of Beeftext. If you use the installer, this folder is typically located at `C:\Program Files (x86)\Beeftext\Translations\`
+2. Unzip the archived folder and copy it to the 'translations' subfolder of Beeftext. If you use the installer, this folder is typically located at `C:\Program Files (x86)\Beeftext\translations\`
 3. Restart Beeftext.
 4. The languages should now be available in the Preferences dialog.
 
