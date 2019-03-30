@@ -2,7 +2,7 @@ Beeftext runs natively in English, and an official French translation is provide
 
 ### Available translations
 
-| Language | Author | Latest Beeftext Version|
+| Language | Author | Version|
 |----------|--------|------------------------|
 |[Russian](https://beeftext.org/translations/BeeftextRu.zip)|Valerij Romanovskij| 1.9|
 
