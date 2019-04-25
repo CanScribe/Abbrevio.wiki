@@ -13,6 +13,6 @@ Beeftext use the emoji list from [emojilib](https://github.com/muan/emojilib). Y
 
 ## Windows support
 
-Emojis are fully supported in Windows 10 and 8.1. Windows 8 and 7 support is back. Other versions does not support emojis.
+Emojis are fully supported in Windows 10 and 8.1. Windows 8 and 7 support is basic. Other versions does not support emojis.
 
 Note that Windows 10 introduces an emojis menu that allows you to pick an emoji from a pop-up windows. Simply type the `WIN + .` or `WIN + ;` shortcut.
