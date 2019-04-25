@@ -46,6 +46,9 @@ The `#{combo:<comboText>}` variable is replace by the substitution text of the c
 
 During the evaluation of a `#{combo:}`, variables within the sub-combos are also evaluated provided they do not create an endless loop. If an endless loop is detected, the #variable creating the loop is not evaluated.
 
+## #{lower:} and #{upper:}
+`#{lower:}` and `#{upper}` are equivalent to `#{combo:}`, but the result is converted to lower-case or upper-case, respectively. If we keep the example used above, `#{lower:xxfn} #{upper:xxln}` will be replaced by `john fitzgerald KENNEDY`.
+
 ## #{cursor}
 The `#{cursor}` variable is a special variable. It is not evaluated. It is removed, but it determines the the position of the text cursor at the end of the substitution. If multiples occurrences of the `#{cursor}` are found, only the on first is used to determine the final position of the text cursor.
 
