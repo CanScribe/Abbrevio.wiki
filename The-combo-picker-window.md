@@ -1,6 +1,6 @@
 ## Why
 
-When you collection of combo grows, it can become difficult to remember all the keywords. In the past, the only solution to this problem was to open the Beeftext main window and to use the search box to locate the combo you are looking for.
+When your collection of combo grows, it can become difficult to remember all the keywords. In the past, the only solution to this problem was to open the Beeftext main window and to use the search box to locate the combo you are looking for.
 
 ## How it works
 
