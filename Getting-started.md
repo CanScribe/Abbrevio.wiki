@@ -60,7 +60,11 @@ Our combo is ready to use. Let's try it. Open your favorite email client, and ty
 
 [[/assets/images/ComboSubstitutionExample.gif|alt=Combo substitution example]]
 
-Our introduction is now complete. Feel free to browse this wiki to learn more about Beeftext.
+# The combo picker
 
+When your collection of combos grows, you will probably not be able to remember all the keywords. That's why the combo picker was introduced. You can invoke the combo picker by pressing `Win+Shift+Enter` in any application and a small window will pop up and will help you pick the combo you are looking for. 
 
+[[/assets/images/ComboPickerDemo.gif|alt=The combo picker in action]]
+
+You can find more information about the combo picker in the [[dedicated wiki page|The-combo-picker-window]].
 
