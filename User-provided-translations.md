@@ -4,7 +4,7 @@ Beeftext runs natively in English, and an official French translation is provide
 
 | Language | Author | Version | Download Link |
 |----------|--------|---------|---------------|
-| :ru: Russian|Valerij Romanovskij| 3.0|[BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip)|
+| :ru: Russian|Valerij Romanovskij| 4.0|[BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip)|
 
 ### How to install a translation
 
