@@ -1,6 +1,8 @@
 # Introduction
 
-Beeftext v6.0 introduces rich text. It is now possible to use formatted text (i.e. text with specific font family, color, size).
+Beeftext v6.0 introduces rich text. It is now possible to use formatted text in combos (i.e. text with specific font family, color, size).
+
+
 
 # Limitations
 
