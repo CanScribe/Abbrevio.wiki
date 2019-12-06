@@ -14,7 +14,7 @@ Beeftext runs natively in English, and an official French translation is provide
 3. Restart Beeftext.
 4. The languages should now be available in the Preferences dialog.
 
-### Why are these translations not included in the Beeftext distribution.
+### Why are these translations not included in the Beeftext distribution?
 
 Two reasons for that:
 
