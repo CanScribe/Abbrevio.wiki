@@ -13,7 +13,3 @@ The following features of the standard version of Beeftext are not available in 
 - The application cannot be set to automatically start when the user logs in.
 - The combo list folder cannot be customized.
 - The application cannot be automatically updated. Update notifications can still be activated, but the only option offered in the new version notification dialog is the 'Download Page' page button that opens the default web browser and browses the GitHub download page for the new release.
-
-## PortableApps.com version
-
-Another portable variant developed for the popular [PortableApps.com](https://portableapps.com) platform will soon be available.
