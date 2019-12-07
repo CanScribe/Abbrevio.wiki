@@ -19,6 +19,10 @@ To translate Beeftext, you will need the translation files (with .ts extension) 
 
 To be usable in Beeftext, the TS files need to be *compiled* into .qm files ('*released*', in Qt lingo). The developer will do that for you.
 
+# Learning Qt Linguist
+
+The best way to learn to use Qt Linguist is to read the [translators page](https://doc.qt.io/qt-5/linguist-translators.html) of the Qt documentation.
+
 # Procedure
 
 1. Contact the [developer](mailto://info@beeftext.org). He will generate and send you the two translation files (beeftext_XX.ts, and xmilib_XX.ts), setup for your language.
@@ -26,4 +30,15 @@ To be usable in Beeftext, the TS files need to be *compiled* into .qm files ('*r
 3. Send the completed translation files back to the developer.
 
 Your translation file will then be integrated in the Beeftext and XMiLib repositories, and the compiled translation files will be published on the [[User provided translations|User-provided-translations]] page.
+
+# Updating a translation
+
+Every new release of Beeftext will likely introduce new text to translate. Once you have submitted your first translation, the TS files are placed in the source code repository on GitHub. All you have to do is grab the the files  from the repository and update the TS file with the missing translations. You can then send the files back to the developer (or, if you are a developer, submit a pull request).
+
+ The files are located in the following repository folder:
+
+- [Beeftext translations folder](https://github.com/xmichelo/Beeftext/tree/master/Beeftext/Translations)
+- [XMiLib translations folder](https://github.com/xmichelo/XMiLib/tree/master/XMiLib/Translations)
+
+To get a copy of the files, click on your translation file, then on the `Raw` button, and use the `Save` feature of your browser.
 
