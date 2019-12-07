@@ -29,7 +29,7 @@ The best way to learn to use Qt Linguist is to read the [translators page](https
 2. Using Qt Linguist, translate the sentences in your language.
 3. Send the completed translation files back to the developer.
 
-Your translation file will then be integrated in the Beeftext and XMiLib repositories, and the compiled translation files will be published on the [[User provided translations|User-provided-translations]] page.
+Your translation files will then be integrated in the Beeftext and XMiLib repositories, and the compiled translation files will be published on the [[User provided translations|User-provided-translations]] page.
 
 # Updating a translation
 
