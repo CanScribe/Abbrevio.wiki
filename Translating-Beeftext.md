@@ -33,7 +33,7 @@ Your translation file will then be integrated in the Beeftext and XMiLib reposit
 
 # Updating a translation
 
-Every new release of Beeftext will likely introduce new text to translate. Once you have submitted your first translation, the TS files are placed in the source code repository on GitHub. All you have to do is grab the the files  from the repository and update the TS file with the missing translations. You can then send the files back to the developer (or, if you are a developer, submit a pull request).
+Every new release of Beeftext will likely introduce new text to translate. Once you have submitted your first translation, the TS files are placed in the source code repository on GitHub. All you have to do is grab the the files  from the repository and update the TS file with the missing translations. You can then send the files back to the developer (or submit a pull request, if you know what it is).
 
  The files are located in the following repository folder:
 
