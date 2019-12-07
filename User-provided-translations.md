@@ -23,4 +23,4 @@ Two reasons for that:
 
 ### I want to translate Beeftext into my language
 
-Please get in touch with the developer to get instructions and tips.
+The procedure for translating Beeftext is detailed in [[this wiki page|Translating-Beeftext]].
