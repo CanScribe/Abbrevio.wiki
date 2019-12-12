@@ -4,7 +4,7 @@ Beeftext runs natively in English, and an official French translation is provide
 
 | Language | Author | Version | Download Link |
 |----------|--------|---------|---------------|
-| :netherlands: Dutch | Sandergit | 1 | [BeeftextNl.zip](https://beeftext.org/translations/BeeftextNl.zip) |
+| :netherlands: Dutch | Sander Goudswaard | 1 | [BeeftextNl.zip](https://beeftext.org/translations/BeeftextNl.zip) |
 | :ru: Russian|Valerij Romanovskij| 4 | [BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip) |
 
 ### How to install a translation
