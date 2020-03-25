@@ -41,6 +41,9 @@ This format is the one used by TextExpander, so files exported from this softwar
 
 Other text expansion software may require manipulation of the CSV file content in an appropriate software (e.g. MS Excel or OpenOffice/LibreOffice Calc).
 
+# Importing from Breevy
+[Breevy](http://www.16software.com/breevy/) uses a custom XML format to store snippets. Beeftext does not yet support import of Breevy files. Thanks to [Mathieu Caroff](https://github.com/mathieucaroff), You can get your snippets into Beeftext by exporting a TextExpander XML file from Breevy and processing this file with the [online tool](https://beeftext-from-textexpander-xml.now.sh/) Mathieu made. More details can be found in [this issue](https://github.com/xmichelo/Beeftext/issues/255#issuecomment-602957647).
+
 # Backup and restore
 
 `Backup` and `Restore` operations are located in the `Advanced` menu. 
