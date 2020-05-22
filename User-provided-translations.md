@@ -8,6 +8,7 @@ Beeftext runs natively in English, and an official French translation is provide
 | :de: German| Mario Behnke | 2 | [BeeftextDe.zip](https://beeftext.org/translations/BeeftextDe.zip) |
 | :it: Italian| Iselio De Lisi | 1 | [BeeftextIt.zip](https://beeftext.org/translations/BeeftextIt.zip) |
 | :poland: Polish| Patryk Tarnowski | 1 | [BeeftextPl.zip](https://beeftext.org/translations/BeeftextPl.zip) |
+| :portugal: Portuguese | Henrique Augusto Lino | 1 | [BeeftextPt.zip](https://beeftext.org/translations/BeeftextPt.zip) |
 | :ru: Russian|Valerij Romanovskij| 6 | [BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip) |
 
 ### How to install a translation
