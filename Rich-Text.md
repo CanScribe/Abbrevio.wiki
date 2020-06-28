@@ -11,7 +11,7 @@ Beeftext is the work of a single developer working on it on his free time, and I
 
 As a consequence, I have decided to drop support for rich text. This decision will lead to the availability of new exciting features: server-less synchronization across multiple computers, insertion of keystrokes such as Tab or Enter, and more.
 
-# Transition
+# Transition.
 
 If you have at least one rich text combo in you library:
 
