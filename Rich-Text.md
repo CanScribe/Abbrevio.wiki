@@ -24,4 +24,4 @@ If you have at least one rich text combo in you library:
 # What to do if you absolutely need rich text.
 
 - Keep Beeftext v7 and disable automatic updates.
-- Switch to a professional product from an software company that has enough resources to correctly support rich text, such as [Phrase Express](https://www.phraseexpress.com/) and [TextExpander](https://textexpander.com/).
+- Switch to a professional product from a software company that has enough resources to correctly support rich text, such as [Phrase Express](https://www.phraseexpress.com/) and [TextExpander](https://textexpander.com/).
