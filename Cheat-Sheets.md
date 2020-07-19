@@ -12,4 +12,4 @@ To Create a CSV cheat sheet file, select `Advanced ➜ Generate Cheat Sheet` fro
 
 # LibreOffice Calc / OpenOffice Calc
 
-[LibreOffice](https://www.libreoffice.org/) and [OpenOffice](https://www.openoffice.org/) can import a Beeftext cheat sheet simply by using the 'File ➜ Open' option in the main menu.
+[LibreOffice Calc](https://www.libreoffice.org/discover/calc/) and [OpenOffice Calc](http://www.openoffice.org/product/calc.html) can import a Beeftext cheat sheet simply by using the 'File ➜ Open' option in the main menu.
