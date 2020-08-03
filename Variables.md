@@ -38,9 +38,11 @@ The `#{dateTime:<format>}` variable is replaced by the current date and/or time 
 
 **Example**: `#{dateTime:yyyy-MM-dd, HH:mm:ss.zzz}` will evaluate to `2018-01-29 20:35:12.120`.
 
-**Format specification**: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format paramater uses the conventions of the Qt date and time functions. Please refer to the documentation for the [QDateTime::toString()](http://doc.qt.io/qt-5/qdatetime.html#toString) function of Qt for a complete list of available format options.
- 
+**Format specification**: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format paramater uses the conventions of the Qt date and time functions. Please refer to the following pages in the Qt documentation for the complete list of available formatting options:
 
+- [Time](https://doc.qt.io/qt-5/qtime.html#toString)
+- [Date](https://doc.qt.io/qt-5/qdate.html#toString-3)
+ 
 ## #{combo:}
 The `#{combo:<comboText>}` variable is replace by the substitution text of the combo defined by the parameter _\<comboText\>_. For example, if you have a combo `xxfn` with the substitution text `John Fitzgerald`, and another combo `xxln` with the substitution text `Kennedy`, you can create a third combo `xxname` with the substitution text `#{combo:xxfn} #{combo:xxln}`, which will give you `John Fitzgerald Kennedy` as a result.
 
