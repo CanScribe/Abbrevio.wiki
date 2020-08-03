@@ -44,9 +44,14 @@ The `#{dateTime:<format>}` variable is replaced by the current date and/or time 
 - [Date](https://doc.qt.io/qt-5/qdate.html#toString-3)
  
 ## #{combo:}
-The `#{combo:<comboText>}` variable is replace by the substitution text of the combo defined by the parameter _\<comboText\>_. For example, if you have a combo `xxfn` with the substitution text `John Fitzgerald`, and another combo `xxln` with the substitution text `Kennedy`, you can create a third combo `xxname` with the substitution text `#{combo:xxfn} #{combo:xxln}`, which will give you `John Fitzgerald Kennedy` as a result.
+The `#{combo:<keyword>}` variable is replaced by the snippet of the combo whose keyword is `<keyword>`. For example, if you have two combos:
 
-During the evaluation of a `#{combo:}`, variables within the sub-combos are also evaluated provided they do not create an endless loop. If an endless loop is detected, the #variable creating the loop is not evaluated.
+- keyword: `xxfn` - snippet `John Fitzgerald`
+- keyword: `xxln` - snippet `Kennedy`
+
+Then you can create a third combo with the snippet `#{combo:xxfn} #{combo:xxln}` that will evaluate to `John Fitzgerald Kennedy`.
+
+During the evaluation of a `#{combo:}` variable, variables within the sub-combos are also evaluated provided they do not create an endless loop. If an endless loop is detected, the #variable creating the loop is not evaluated.
 
 ## #{lower:} and #{upper:}
 `#{lower:}` and `#{upper}` are equivalent to `#{combo:}`, but the result is converted to lower-case or upper-case, respectively. If we keep the example used above, `#{lower:xxfn} #{upper:xxln}` will be replaced by `john fitzgerald KENNEDY`.
