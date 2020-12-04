@@ -67,6 +67,15 @@ The `#{input:<description>}` variable allow the user to interactively type text 
 ## #{envVar:}
 The `#{envVar:<variableName>}` variable is replaced by the content of the environment variable located after the colon, e.g. `#{envVar:USERNAME} will be replaced by the login of the current Windows user.
 
+## #{powershell:}
+
+The `#{powershell:<pathToScript>}` variable executes the PowerShell script located at `<pathToScript>`, and inserts its output in the snippet. For instance if a user ComputerUser has the following script in a file located at `C:\Temp\script.ps1`:
+```powershell
+Write-Host -NoNewLine ([System.Environment]::UserName)
+```
+
+the snippet `Hello #{powershell:C\Temp\script.ps1}!` will evaluate to `Hello ComputerUser!`
+
 # Context menu
 All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
 
