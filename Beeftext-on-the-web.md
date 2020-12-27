@@ -8,7 +8,7 @@ Follow [Beeftext on Twitter](https://twitter.com/beeftext) to receive informatio
 
 ### Development
 
-Developers can visit the [Beeftext project page on GitHub](https://github.com/xmichelo/Beeftext) to download the source code for the application and participate in the development of Beeftext.
+Developers can visit the [Beeftext project page on GitHub](https://github.com/xmichelo/Beeftext) to download the source code for the application. The project is not looking for new contributors at the moment, except for translations.
 
 ### Help
 The [Beeftext wiki on GitHub](https://github.com/xmichelo/Beeftext/wiki) is the official manual for Beeftext.
