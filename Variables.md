@@ -76,7 +76,7 @@ Write-Host -NoNewLine ([System.Environment]::UserName)
 
 the snippet `Hello #{powershell:C:\Temp\script.ps1}!` will evaluate to `Hello ComputerUser!`
 
-Powershell script let the user perform advanced task. As a second example, here is a script that will retrieve the version number of the latest available version of Beeftext:
+Powershell scripts let the user perform advanced tasks. As a second example, here is a script that will retrieve the version number of the latest available version of Beeftext:
 
 ```powershell
 try 
