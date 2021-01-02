@@ -74,7 +74,22 @@ The `#{powershell:<pathToScript>}` variable executes the PowerShell script locat
 Write-Host -NoNewLine ([System.Environment]::UserName)
 ```
 
-the snippet `Hello #{powershell:C\Temp\script.ps1}!` will evaluate to `Hello ComputerUser!`
+the snippet `Hello #{powershell:C:\Temp\script.ps1}!` will evaluate to `Hello ComputerUser!`
+
+Powershell script let the user perform advanced task. As a second example, here is a script that will retrieve the version number of the latest available version of Beeftext:
+
+```powershell
+try 
+{
+   $response = Invoke-WebRequest https://beeftext.org/latestVersionInfo.json | ConvertFrom-Json
+   $result = "{0}.{1}" -f $response.'versionMajor', $response.'versionMinor'
+} 
+catch
+{
+   $result = "unknown" 
+}
+Write-Host -NoNewLine $result
+```
 
 # Context menu
 All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
