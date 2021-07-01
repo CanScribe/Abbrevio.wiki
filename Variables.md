@@ -38,10 +38,15 @@ The `#{dateTime:<format>}` variable is replaced by the current date and/or time 
 
 **Example**: `#{dateTime:yyyy-MM-dd, HH:mm:ss.zzz}` will evaluate to `2018-01-29 20:35:12.120`.
 
-**Format specification**: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format paramater uses the conventions of the Qt date and time functions. Please refer to the following pages in the Qt documentation for the complete list of available formatting options:
+**Format specification**: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format parameter uses the conventions of the Qt date and time functions. Please refer to the following pages in the Qt documentation for the complete list of available formatting options:
 
-- [Time](https://doc.qt.io/qt-5/qtime.html#toString)
-- [Date](https://doc.qt.io/qt-5/qdate.html#toString-3)
+- [Time](https://doc.qt.io/qt-6/qtime.html#toString)
+- [Date](https://doc.qt.io/qt-6/qdate.html#toString-3)
+
+Starting with Beeftext 9.0, the format string can also include the week number using `ww` (week number with leading zero) and `w` (week number without leading zero). For instance:
+
+- `The week number is #{dateTime:w}.` will be replaced by `The week number is 6.`
+- `The week number is #{dateTime:ww}.` will be replaced by `The week number is 06.`
  
 ## #{combo:}
 The `#{combo:<keyword>}` variable is replaced by the snippet of the combo whose keyword is `<keyword>`. For example, if you have two combos:
