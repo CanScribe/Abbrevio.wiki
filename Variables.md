@@ -43,7 +43,7 @@ The `#{dateTime:<format>}` variable is replaced by the current date and/or time 
 - [Time](https://doc.qt.io/qt-6/qtime.html#toString)
 - [Date](https://doc.qt.io/qt-6/qdate.html#toString-3)
 
-Starting with Beeftext 9.0, the format string can also include the week number using `ww` (week number with leading zero) and `w` (week number without leading zero). For instance:
+Starting with Beeftext 9.0, the format string can also include the week number using `ww` (week number with leading zero) and `w` (week number without leading zero). For instance, during the sixth week of the year:
 
 - `The week number is #{dateTime:w}.` will be replaced by `The week number is 6.`
 - `The week number is #{dateTime:ww}.` will be replaced by `The week number is 06.`
