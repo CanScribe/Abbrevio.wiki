@@ -86,7 +86,7 @@ Powershell scripts let the user perform advanced tasks. As a second example, her
 ```powershell
 try 
 {
-   $response = Invoke-WebRequest https://beeftext.org/latestVersionInfo.json | ConvertFrom-Json
+   $response = Invoke-WebRequest -UseBasicParsing https://beeftext.org/latestVersionInfo.json | ConvertFrom-Json
    $result = "{0}.{1}" -f $response.'versionMajor', $response.'versionMinor'
 } 
 catch
