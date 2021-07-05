@@ -10,7 +10,7 @@ Beeftext does not store nor share what you type. As soon as we are sure you're n
 
 # SmartScreen
 
-If you have Windows Defender SmartScreen enabled in you Windows Security settings (it is on by default), you will most likely get a warning screen from Windows when you try to launch the Beeftext installer.
+If you have Windows Defender SmartScreen enabled in your Windows Security settings (it is on by default), you will most likely get a warning screen from Windows when you try to launch the Beeftext installer.
 
 [[/assets/images/SmartScreen1.png|alt=SmartScreen warning message]]
 
