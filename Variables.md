@@ -143,6 +143,15 @@ The list of available keys is:
 
 **Note**: it is not currently possible to generate shortcuts, such as `Ctrl+A`.
 -->
+
+<!--
+## #{delay:}
+
+The `#{delay:}` variable has been introduced in Beeftext v11.0. It allows to pause the expansion of the snippet for a specified amount of milliseconds. The following snippet will paste `abc`, pause for 500 milliseconds, then paste `def`.
+
+`abc#{delay:500}def`
+-->
+
 # Context menu
 All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
 
