@@ -96,6 +96,53 @@ catch
 Write-Host -NoNewLine $result
 ```
 
+<!--
+
+## #{key:}
+
+The key variable has been introduced in Beeftext v11.0. It allows to emulate the pressing of a non printable character key. for instance, the following snippet will generate a 1 and a 2 separated by a tab:
+
+`1#{key:tab}2`
+
+Optionally, you can specify the number of time the key should be repeated. The following snippet will emulate 10 times the Up arrow key:
+
+`#{key:up:10}`
+
+The list of available keys is:
+
+- space
+- tab
+- enter
+- insert
+- delete
+- home
+- end
+- pageUp
+- pageDown
+- up
+- down
+- left
+- right
+- escape
+- printScreen
+- pause
+- numLock
+- volumeMute
+- volumeUp
+- volumeDown
+- mediaNextTrack
+- mediaPreviousTrack
+- mediaStop
+- mediaPlayPause
+- mediaSelect
+- windows
+- control
+- alt
+- shift
+- f1 ... f24
+
+**Note**: it is not currently possible to generate shortcuts, such as `Ctrl+A`.
+-->
 # Context menu
 All available variables can be easily inserted using the *Insert Variable* sub-menu in the snippet editor' s context menu.
 
