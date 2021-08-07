@@ -95,6 +95,34 @@ catch
 }
 Write-Host -NoNewLine $result
 ```
+<!--
+
+By default, the execution of the script will be terminated by Beeftext if it does finish by itself within 10 seconds. Starting with Beeftext v11.0, this timeout mechanism can be modified or disabled. using the extended syntax `#{powershell:<pathToScript>:<timeoutMs>`
+
+The `timeoutMs` value should be a positive integer, with no sign.
+- if set to `0`, Beeftext will wait indefinitely for the script to terminate.
+- if set to an non-zero position integer, Beeftext will terminate the script within `timeoutMs` milliseconds.
+
+As an example, let's assume the following script (contributed by [th-schall](https://github.com/th-schall)) is stored in the file `C:\Temp\filename.ps1`.
+
+```powershell
+Add-Type -AssemblyName System.Windows.Forms
+$outstring = "No selection"
+$dialog = New-Object System.Windows.Forms.OpenFileDialog
+$dialog.initialDirectory = "MyComputer"
+$dialog.filter = "All Files (*.*)|*.*"
+$response = $dialog.ShowDialog((New-Object System.Windows.Forms.Form -Property @{TopMost = $true }))
+if ($dialog.Filename) { $outstring = Split-Path $dialog.Filename -leaf }
+Write-Host -NoNewLine $outstring
+```
+
+This script display a file picking dialog and return the name of the selected file (without path).
+
+- The snippet `The name of the file is "#{powershell:C:\Temp\filename.ps1}".` will display a dialog that will disappear automatically after 10 seconds.
+- The snippet `The name of the file is "#{powershell:C:\Temp\filename.ps1:5000}".` will display a dialog that will disappear automatically after 5 seconds.
+- The snippet `The name of the file is "#{powershell:C:\Temp\filename.ps1:0}".` will display a dialog that will only disappear when the user validates or cancels it.
+
+-->
 
 <!--
 
