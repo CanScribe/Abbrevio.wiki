@@ -48,6 +48,26 @@ Starting with Beeftext 9.0, the format string can also include the week number u
 - `The week number is #{dateTime:w}.` will be replaced by `The week number is 6.`
 - `The week number is #{dateTime:ww}.` will be replaced by `The week number is 06.`
  
+## #{dateTime::}
+
+The third variant of the `{dateTime}` variables let you perform date and time calculation by adding or subtracting time to the current date/time. The format is `#{dateTime:<dateTimeShift>:<format>}`, where `<dateTimeShift>` is a sequence of addition and susbstraction such as `+1d-1w+3h`, which adds 1 day, remove 1 week and adds 3 hours to the current date. The available time specifiers are:
+
+- y: year
+- M: month
+- w: week
+- d: day
+- h: hour
+- m: minute
+- s: second
+- z: milliseconds
+
+Example: `#{dateTime:+1d-1y+2h:yyyy-MM-dd hh:mm:ss}`: will be replaced by the current date 1 day, minus 1 year and plus 2 hours.
+
+**Notes**
+- The dateFormat parameter can be omitted, but the final colon is mandatory, e.g: `#{dateTime:+1d:}` will be replaced by the current date plus on days, formatted using the current system settings.
+- The sign specifier, even when positive, is mandatory `#{dateTime:+1d:}` is valid, `#{dateTime:1d:}` is not.
+
+
 ## #{combo:}
 The `#{combo:<keyword>}` variable is replaced by the snippet of the combo whose keyword is `<keyword>`. For example, if you have two combos:
 
