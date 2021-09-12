@@ -31,6 +31,11 @@ The best way to learn to use Qt Linguist is to read the [translators page](https
 
 Your translation files will then be integrated in the Beeftext and XMiLib repositories, and the compiled translation files will be published on the [[User provided translations|User-provided-translations]] page.
 
+# Notes
+
+- During translation, you will encounter `%1`, `%2`, ... These special words are placeholders that are meant to be replaced by pieces of text that will be determined at runtime. Keep them as is in you translations.
+- You will sometime encounter `&` characters apparently randomly placed in some words (mostly likely at the beginning). These ampersands indicates the position of the character to underline for the [Alt-Underline](https://www.windowscentral.com/how-enable-and-use-alt-underline-keyboard-shortcut-windows-10) accessibility feature of windows. This feature underlines a letter when you press the Alt button in order to navigate through menus and buttons without using a mouse. Make sure your translation also has a character preceded by an ampersand if there is one in the original sentence. As the ampersand character has a special meaning, if you encounter `&&`, it represents an actual ampersand character.
+
 # Updating a translation
 
 Every new release of Beeftext will likely introduce new text to translate. Once you have submitted your first translation, the TS files are placed in the source code repository on GitHub. All you have to do is grab the the files  from the repository and update the TS file with the missing translations. You can then send the files back to the developer (or submit a pull request, if you know what it is).
