@@ -186,6 +186,16 @@ The list of available keys is:
 
 **Note**: it is not currently possible to generate shortcuts, such as `Ctrl+A`.
 
+## #{shortcut:}
+
+The shortcut variable was introduced in Beeftext v12.0. You can use it to invoke a shortcut from a snippet. 
+
+For instance the snippet `Before#{shortcut:Ctrl+Shift+J}After` paste `Before`,n invoke the Ctrl+Shift+J shortcut, then paste ` After`.
+
+Be careful when using shortcuts, as they may interfere with the behavior of Beeftext (notably when manipulating the clipboard), and they are generally application dependent.
+
+*Tip*: the combo editor's context menu for inserting a shortcut variable will display a window that will record your shortcut. It's helpful to avoid mistakes when typing the shortcut's description.
+
 ## #{delay:}
 
 The `#{delay:}` variable has been introduced in Beeftext v11.0. It allows to pause the expansion of the snippet for a specified amount of milliseconds. The following snippet will paste `abc`, pause for 500 milliseconds, then paste `def`.
