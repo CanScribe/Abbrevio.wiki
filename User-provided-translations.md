@@ -10,7 +10,7 @@ Beeftext runs natively in English, and an official French translation is provide
 | :poland: Polish| Patryk Tarnowski | 2 | [BeeftextPl.zip](https://beeftext.org/translations/BeeftextPl.zip) |
 | :portugal: Portuguese | Henrique Augusto Lino | 2 | [BeeftextPt.zip](https://beeftext.org/translations/BeeftextPt.zip) |
 | :ru: Russian|Valerij Romanovskij| 6 | [BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip) |
-| :taiwan: Traditional Chinese (Taiwan) |pen2tw| 1 | [BeeftextZh.zip](https://beeftext.org/translations/BeeftextZh.zip) |
+| :taiwan: Traditional Chinese (Taiwan) |pen2tw| 2 | [BeeftextZh.zip](https://beeftext.org/translations/BeeftextZh.zip) |
 
 ### How to install a translation
 
