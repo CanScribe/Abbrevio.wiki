@@ -4,13 +4,14 @@ Beeftext runs natively in English, and an official French translation is provide
 
 | Language | Author | Version | Download Link |
 |----------|--------|---------|---------------|
-| :netherlands: Dutch | Ron van de Crommert, Sander Goudswaard | 2 | [BeeftextNl.zip](https://beeftext.org/translations/BeeftextNl.zip) |
-| :de: German| Mario Behnke | 2 | [BeeftextDe.zip](https://beeftext.org/translations/BeeftextDe.zip) |
-| :it: Italian| Iselio De Lisi | 1 | [BeeftextIt.zip](https://beeftext.org/translations/BeeftextIt.zip) |
-| :poland: Polish| Patryk Tarnowski | 2 | [BeeftextPl.zip](https://beeftext.org/translations/BeeftextPl.zip) |
-| :portugal: Portuguese | Henrique Augusto Lino | 2 | [BeeftextPt.zip](https://beeftext.org/translations/BeeftextPt.zip) |
-| :ru: Russian|Valerij Romanovskij| 6 | [BeeftextRu.zip](https://beeftext.org/translations/BeeftextRu.zip) |
-| :taiwan: Traditional Chinese (Taiwan) |pen2tw| 2 | [BeeftextZh.zip](https://beeftext.org/translations/BeeftextZh.zip) |
+| :netherlands: Dutch | Ron van de Crommert, Sander Goudswaard | 3 | [Beeftext_nl_NL.zip](https://beeftext.org/translations/Beeftext_nl_NL.zip) |
+| :de: German| Mario Behnke | 3 | [Beeftext_de_DE.zip](https://beeftext.org/translations/Beeftext_de_DE.zip) |
+| :it: Italian| Iselio De Lisi | 2 | [Beeftext_it_IT.zip](https://beeftext.org/translations/Beeftext_it_IT.zip) |
+| :poland: Polish| Patryk Tarnowski | 3 | [Beeftext_pl_PL.zip](https://beeftext.org/translations/Beeftext_pl_PL.zip) |
+| :portugal: Portuguese | Henrique Augusto Lino | 3 | [Beeftext_pt_PT.zip](https://beeftext.org/translations/Beeftext_pt_PT.zip) |
+| :ru: Russian|Valerij Romanovskij| 7 | [Beeftext_ru_RU.zip](https://beeftext.org/translations/Beeftext_ru_RU.zip) |
+| :cn: Simplified Chinese |Evan| 1 | [Beeftext_zh_CN.zip](https://beeftext.org/translations/Beeftext_zh_CN.zip) |
+| :taiwan: Traditional Chinese |pen2tw| 3 | [Beeftext_zh_TW.zip](https://beeftext.org/translations/Beeftext_zh_TW.zip) |
 
 ### How to install a translation
 
