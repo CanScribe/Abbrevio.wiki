@@ -6,7 +6,7 @@ When your collection of combo grows, it can become difficult to remember all the
 
 Beeftext 3.0 introduces a new feature called the **combo picker**. 
 
-- Using a global shortcut you can invoke a small window, the **combo picker**. By default the shortcut is `Win+Shift+Enter`, and it can be triggered from any application.
+- Using a global shortcut you can invoke a small window, the **combo picker**. By default the shortcut is `Ctrl+Alt+Shift+Enter`, and it can be triggered from any application.
 - You can directly type words from the description or the keyword of your combo, and a list of matching combos will be displayed.
 - Once you have located the combo you are looking for, use the up and down arrow keys to select the combo, and press the `Enter` key to trigger it.
 
