@@ -11,6 +11,7 @@ Beeftext runs natively in English, and an official French translation is provide
 | :portugal: Portuguese | Henrique Augusto Lino | 3 | [Beeftext_pt_PT.zip](https://beeftext.org/translations/Beeftext_pt_PT.zip) |
 | :ru: Russian|Valerij Romanovskij| 7 | [Beeftext_ru_RU.zip](https://beeftext.org/translations/Beeftext_ru_RU.zip) |
 | :cn: Simplified Chinese |Evan| 1 | [Beeftext_zh_CN.zip](https://beeftext.org/translations/Beeftext_zh_CN.zip) |
+| :es: Spanish |Luis Medel| 1 | [Beeftext_es_ES.zip](https://beeftext.org/translations/Beeftext_es_ES.zip) |
 | :taiwan: Traditional Chinese |pen2tw| 3 | [Beeftext_zh_TW.zip](https://beeftext.org/translations/Beeftext_zh_TW.zip) |
 
 ### How to install a translation
