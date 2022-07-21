@@ -33,9 +33,11 @@ Like the export feature, two file formats are supported for import:
 
 Beeftext expects CSV files to complies with the following rules:
 
-- The file must use the comma character as a separator.
+- The file must use the comma `,` character as a separator.
 - The file must have exactly 3 columns that will contain, in that order: the keyword, the snippet, and the combo name.
-- The third column can be empty, in which case the keyword of the combo will be used as its name.
+- If the text contains space, surround it with double quotes `"` 
+- The third column can be empty, in which case the keyword of the combo will be used as its name. Make sur to use a comma after the second column.
+- The file must not have a header, nor empty lines.
 
 This format is the one used by TextExpander, so files exported from this software can be imported as-is. Note that macros are not converted automatically in Beeftext-compatible variables. 
 
