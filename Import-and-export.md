@@ -33,7 +33,7 @@ Like the export feature, two file formats are supported for import:
 
 Beeftext expects CSV files to complies with the following rules:
 
-- The text encoding must be UTF-8, otherwise you will encounter problem with non ASCII characters.
+- The text encoding must be UTF-8, otherwise you will encounter problems with non ASCII characters.
 - The file must use the comma `,` character as a separator.
 - The file must have exactly 3 columns that will contain, in that order: the keyword, the snippet, and the combo name.
 - If the text contains space, surround it with double quotes `"` 
