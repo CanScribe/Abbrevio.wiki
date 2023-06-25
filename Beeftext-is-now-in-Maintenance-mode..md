@@ -3,7 +3,7 @@ i  have decided to put Beeftext in maintenance mode.
 # What does it mean?
 
 - The software will not be actively developed anymore.
-- I will provide fixes when updates to Windows break its behavior, like it happened with a Windows 11 update last year,
+- I will provide fixes when updates to Windows break its behavior, as I did when a Windows 11 update last year caused trouble last year.
 - Do not expect any new feature.
 - No new translation will be integrated.
 
