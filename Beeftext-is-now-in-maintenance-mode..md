@@ -20,3 +20,6 @@ That being said, Beeftext is not dead, you can still safely use it, for free, an
 - Nearly [50K downloads for v16.0 alone](https://tooomm.github.io/github-release-stats/?username=xmichelo&repository=Beeftext). The total number of download is above 300K, but it includes self-updates, so it is not extremely relevant.
 - 48 releases (including beta).
 - 882 commits so far.
+
+-- 
+Xavier Michelon
