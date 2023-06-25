@@ -1,3 +1,7 @@
+## Announcement
+
+[Beeftext is now in maintenance mode](https://github.com/xmichelo/Beeftext/wiki/Beeftext-is-now-in-maintenance-mode).
+
 ## Beeftext makes your typing life easier
 
 Are you tired of repeatedly typing the same text over and over again?
