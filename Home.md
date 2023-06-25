@@ -21,9 +21,3 @@ You can verify that because **Beeftext is open-source**. The source code for the
 ## Beeftext respects your privacy
 
 To perform its job and be able to work everywhere, Beeftext 'listens' to your keystrokes. Beeftext is notified of every keyboard (and mouse) interaction, as long as the program is running. But **Beeftext does not store any information** related to your typing, and absolutely **no data is sent to any server** for any reason. The only network activity performed by Beeftext is a daily download of a text file from the Beeftext website to check if a newer version of the application is available. This feature can be disabled in the application preferences.
-
-## Beeftext is young
-
-Beeftext is still in an early phase of its development. Bugs can occur and the author will do his best to fix them. Do not hesitate to report them in the [issue tracker](https://github.com/xmichelo/Beeftext/issues) on our [GitHub project page](https://github.com/xmichelo/Beeftext). A lot of new features are planned for future releases.
-
-You feedback is appreciated and will be extremely useful to shape the future of Beeftext. Do not hesitate to [tweet us](https://twitter.com/beeftext) your remarks, concerns and support.
