@@ -1,4 +1,6 @@
-# Introduction
+Beeftext is now in maintenance mode and will not accept any new translation request.
+
+<!--- # Introduction
 
 This document describes how to translate Beeftext in a new unsupported language. This process does not require any developer skills.
 
@@ -46,4 +48,5 @@ Every new release of Beeftext will likely introduce new text to translate. Once 
 - [XMiLib translations folder](https://github.com/xmichelo/XMiLib/tree/master/XMiLib/Translations)
 
 To get a copy of the files, click on your translation file, then on the `Raw` button, and use the `Save` feature of your browser.
-
+*/ 
+--->
