@@ -1,4 +1,4 @@
-Beeftext lets you import and export combos.
+Abbrevio lets you import and export combos.
 
 # Exporting combos
 
@@ -8,7 +8,7 @@ You can export files in two formats: JSON and CSV.
 
 ## JSON format
 
-The [JSON format](https://en.wikipedia.org/wiki/JSON) is a Beeftext-specific file format. All the information regarding combos are exported, except combos groups. 
+The [JSON format](https://en.wikipedia.org/wiki/JSON) is a Abbrevio-specific file format. All the information regarding combos are exported, except combos groups. 
 
 ## CSV format
 
@@ -28,10 +28,10 @@ In this dialog you can select the file, the group into which the imported combos
 
 Like the export feature, two file formats are supported for import: 
 
-- [JSON format](https://en.wikipedia.org/wiki/JSON) file exported using Beeftext's own export function.
+- [JSON format](https://en.wikipedia.org/wiki/JSON) file exported using Abbrevio's own export function.
 - [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file coming from any application.
 
-Beeftext expects CSV files to complies with the following rules:
+Abbrevio expects CSV files to complies with the following rules:
 
 - The text encoding must be UTF-8, otherwise you will encounter problems with non ASCII characters.
 - The file must use the comma `,` character as a separator.
@@ -40,12 +40,12 @@ Beeftext expects CSV files to complies with the following rules:
 - The third column can be empty, in which case the keyword of the combo will be used as its name. Make sur to use a comma after the second column.
 - The file must not have a header, nor empty lines.
 
-This format is the one used by TextExpander, so files exported from this software can be imported as-is. Note that macros are not converted automatically in Beeftext-compatible variables. 
+This format is the one used by TextExpander, so files exported from this software can be imported as-is. Note that macros are not converted automatically in Abbrevio-compatible variables. 
 
 Other text expansion software may require manipulation of the CSV file content in an appropriate software (e.g. MS Excel or OpenOffice/LibreOffice Calc).
 
 # Importing from Breevy
-[Breevy](http://www.16software.com/breevy/) uses a custom XML format to store snippets. Beeftext does not yet support import of Breevy files. Thanks to [Mathieu Caroff](https://github.com/mathieucaroff), You can get your snippets into Beeftext by exporting a TextExpander XML file from Breevy and processing this file with the [online tool](https://beeftext-from-textexpander-xml.now.sh/) Mathieu made. More details can be found in [this issue](https://github.com/xmichelo/Beeftext/issues/255#issuecomment-602957647).
+[Breevy](http://www.16software.com/breevy/) uses a custom XML format to store snippets. Abbrevio does not yet support import of Breevy files. Thanks to [Mathieu Caroff](https://github.com/mathieucaroff), You can get your snippets into Abbrevio by exporting a TextExpander XML file from Breevy and processing this file with the [online tool](https://beeftext-from-textexpander-xml.now.sh/) Mathieu made. More details can be found in [this issue](https://github.com/xmichelo/Beeftext/issues/255#issuecomment-602957647) on the original Beeftext repository.
 
 # Backup and restore
 

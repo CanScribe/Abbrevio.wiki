@@ -1,6 +1,6 @@
 # Definition
 
-Variables are specially formatted text elements that can be placed in the substitution text of a combo. Every time Beeftext perform a combo substitution, the content of each variable is evaluated and the variable is replaced by the result of this evaluation.
+Variables are specially formatted text elements that can be placed in the substitution text of a combo. Every time Abbrevio perform a combo substitution, the content of each variable is evaluated and the variable is replaced by the result of this evaluation.
 ## Example
 
 Using variables, the substitution text `#{dateTime:yyyy-MM-dd}, #{combo:xxc}, Switzerland` can expand to `2018-01-30, Lausanne, Switzerland`, provided you have already defined a comb `xxc` that expands to `Lausanne`.
@@ -38,12 +38,12 @@ The `#{dateTime:<format>}` variable is replaced by the current date and/or time 
 
 **Example**: `#{dateTime:yyyy-MM-dd, HH:mm:ss.zzz}` will evaluate to `2018-01-29 20:35:12.120`.
 
-**Format specification**: Beeftext uses the [Qt framework](https://www.qt.io). As a consequence the date & time format parameter uses the conventions of the Qt date and time functions. Please refer to the following pages in the Qt documentation for the complete list of available formatting options:
+**Format specification**: Abbrevio uses the [Qt framework](https://www.qt.io). As a consequence the date & time format parameter uses the conventions of the Qt date and time functions. Please refer to the following pages in the Qt documentation for the complete list of available formatting options:
 
 - [Time](https://doc.qt.io/qt-6/qtime.html#toString)
 - [Date](https://doc.qt.io/qt-6/qdate.html#toString-3)
 
-Starting with Beeftext 9.0, the format string can also include the week number using `ww` (week number with leading zero) and `w` (week number without leading zero). For instance, during the sixth week of the year:
+Starting with Abbrevio 9.0, the format string can also include the week number using `ww` (week number with leading zero) and `w` (week number without leading zero). For instance, during the sixth week of the year:
 
 - `The week number is #{dateTime:w}.` will be replaced by `The week number is 6.`
 - `The week number is #{dateTime:ww}.` will be replaced by `The week number is 06.`
@@ -101,12 +101,12 @@ Write-Host -NoNewLine ([System.Environment]::UserName)
 
 the snippet `Hello #{powershell:C:\Temp\script.ps1}!` will evaluate to `Hello ComputerUser!`
 
-Powershell scripts let the user perform advanced tasks. As a second example, here is a script that will retrieve the version number of the latest available version of Beeftext:
+Powershell scripts let the user perform advanced tasks. As a second example, here is a script that will retrieve the version number of the latest available version of Abbrevio:
 
 ```powershell
 try 
 {
-   $response = Invoke-WebRequest -UseBasicParsing https://beeftext.org/latestVersionInfo.json | ConvertFrom-Json
+   $response = Invoke-WebRequest -UseBasicParsing https://abbrevio.org/latestVersionInfo.json | ConvertFrom-Json
    $result = "{0}.{1}" -f $response.'versionMajor', $response.'versionMinor'
 } 
 catch
@@ -116,11 +116,11 @@ catch
 Write-Host -NoNewLine $result
 ```
 
-By default, the execution of the script will be terminated by Beeftext if it does finish by itself within 10 seconds. Starting with Beeftext v11.0, this timeout mechanism can be modified or disabled. using the extended syntax `#{powershell:<pathToScript>:<timeoutMs>`
+By default, the execution of the script will be terminated by Abbrevio if it does finish by itself within 10 seconds. Starting with Abbrevio v11.0, this timeout mechanism can be modified or disabled. using the extended syntax `#{powershell:<pathToScript>:<timeoutMs>`
 
 The `timeoutMs` value should be a positive integer, with no sign.
-- if set to `0`, Beeftext will wait indefinitely for the script to terminate.
-- if set to an non-zero position integer, Beeftext will terminate the script within `timeoutMs` milliseconds.
+- if set to `0`, Abbrevio will wait indefinitely for the script to terminate.
+- if set to an non-zero position integer, Abbrevio will terminate the script within `timeoutMs` milliseconds.
 
 As an example, let's assume the following script (contributed by [th-schall](https://github.com/th-schall)) is stored in the file `C:\Temp\filename.ps1`.
 
@@ -143,7 +143,7 @@ This script display a file picking dialog and return the name of the selected fi
 
 ## #{key:}
 
-The key variable has been introduced in Beeftext v11.0. It allows to emulate the pressing of a non printable character key. for instance, the following snippet will generate a 1 and a 2 separated by a tab:
+The key variable has been introduced in Abbrevio v11.0. It allows to emulate the pressing of a non printable character key. for instance, the following snippet will generate a 1 and a 2 separated by a tab:
 
 `1#{key:tab}2`
 
@@ -188,17 +188,17 @@ The list of available keys is:
 
 ## #{shortcut:}
 
-The shortcut variable was introduced in Beeftext v12.0. You can use it to invoke a shortcut from a snippet. 
+The shortcut variable was introduced in Abbrevio v12.0. You can use it to invoke a shortcut from a snippet. 
 
 For instance the snippet `Before#{shortcut:Ctrl+Shift+J}After` paste `Before`,n invoke the Ctrl+Shift+J shortcut, then paste ` After`.
 
-Be careful when using shortcuts, as they may interfere with the behavior of Beeftext (notably when manipulating the clipboard), and they are generally application dependent.
+Be careful when using shortcuts, as they may interfere with the behavior of Abbrevio (notably when manipulating the clipboard), and they are generally application dependent.
 
 *Tip*: the combo editor's context menu for inserting a shortcut variable will display a window that will record your shortcut. It's helpful to avoid mistakes when typing the shortcut's description.
 
 ## #{delay:}
 
-The `#{delay:}` variable has been introduced in Beeftext v11.0. It allows to pause the expansion of the snippet for a specified amount of milliseconds. The following snippet will paste `abc`, pause for 500 milliseconds, then paste `def`.
+The `#{delay:}` variable has been introduced in Abbrevio v11.0. It allows to pause the expansion of the snippet for a specified amount of milliseconds. The following snippet will paste `abc`, pause for 500 milliseconds, then paste `def`.
 
 `abc#{delay:500}def`
 

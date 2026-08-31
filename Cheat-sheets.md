@@ -1,5 +1,5 @@
 # Purpose
-Beeftext v7.2 introduced the possibility to generate a cheat sheet that can be printed. Rather than offering tons of options, Beeftext can generate a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values), that can be easily imported in a spreadsheet application. This way the user can select the data he wants to include and format at will.
+Abbrevio v7.2 introduced the possibility to generate a cheat sheet that can be printed. Rather than offering tons of options, Abbrevio can generate a [CSV](https://en.wikipedia.org/wiki/Comma-separated_values), that can be easily imported in a spreadsheet application. This way the user can select the data he wants to include and format at will.
 
 To Create a CSV cheat sheet file, select `Advanced ➜ Generate Cheat Sheet` from the application main menu.
 
@@ -13,9 +13,8 @@ To Create a CSV cheat sheet file, select `Advanced ➜ Generate Cheat Sheet` fro
 
 # LibreOffice Calc / OpenOffice Calc
 
-[LibreOffice Calc](https://www.libreoffice.org/discover/calc/) and [OpenOffice Calc](http://www.openoffice.org/product/calc.html) can import a Beeftext cheat sheet simply by using the `File ➜ Open` option in the main menu. Make sure the following options are selected:
+[LibreOffice Calc](https://www.libreoffice.org/discover/calc/) and [OpenOffice Calc](http://www.openoffice.org/product/calc.html) can import a Abbrevio cheat sheet simply by using the `File ➜ Open` option in the main menu. Make sure the following options are selected:
 
 - `Character set` is set to `Unicode (UTF-8)`
 - `Separator Options` is set to `Separated by`, and that only the `Comma` box is checked. 
 - `String delimiter` is set to `"`
-

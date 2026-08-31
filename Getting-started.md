@@ -1,6 +1,6 @@
-# The Beeftext main window
+# The Abbrevio main window
 
-When opening Beeftext for the first time, the main window is displayed. If the main window does not appear, you can simply double click on the red Beeftext icon in the notification area (a.k.a. system tray).
+When opening Abbrevio for the first time, the main window is displayed. If the main window does not appear, you can simply double click on the Abbrevio icon in the notification area (a.k.a. system tray).
 
 [[/assets/images/MainWindowFirstStartup.png|alt=A sample Combo]]
 
@@ -8,7 +8,7 @@ The main window is divided in two parts, *combos* and *groups*.
 
 ## Combos
 
-On the right is the list of combos. Combos are the central element in Beeftext. A combo associates a short keyword to a snippet, which is a bigger piece of text. Every time you type a combo keyword in any application, it is automatically replaced by the combo snippet.
+On the right is the list of combos. Combos are the central element in Abbrevio. A combo associates a short keyword to a snippet, which is a bigger piece of text. Every time you type a combo keyword in any application, it is automatically replaced by the combo snippet.
 
 ## Groups
 
@@ -16,11 +16,11 @@ The leftmost part of the main window contains the group list. Groups are entitie
 
 # Creating your first combo
 
-Our first combo is going to be an email signature. Most email client let you defined signature, but you may be using several email clients, and may want to have different email signatures, maybe in different languages. Rather than duplicating email signatures in every client you use, you can create a Beeftext combo that you can use in any application.
+Our first combo is going to be an email signature. Most email client let you defined signature, but you may be using several email clients, and may want to have different email signatures, maybe in different languages. Rather than duplicating email signatures in every client you use, you can create a Abbrevio combo that you can use in any application.
 
 ## Picking a keyword
 
-The keyword is the text we will type when we want to insert our signature. The keyword must be short, and we must make sure that we do not trigger the combo by mistake while typing text. For our signature, the keyword will be `btsig` (**B**eef**T**text **sig**nature).
+The keyword is the text we will type when we want to insert our signature. The keyword must be short, and we must make sure that we do not trigger the combo by mistake while typing text. For our signature, the keyword will be `absig` (**Ab**brevio **sig**nature).
 
 ## Our signature
 
@@ -30,7 +30,7 @@ We will use a classic text-only signature as our combo snippet:
 
     -- 
     John Doe
-    <john.doe@beeftext.org>
+    <john.doe@abbrevio.org>
 
 ## The New Combo dialog
 
@@ -49,14 +49,14 @@ Once the *New Combo* dialog appears, we can fill it as illustrated in the screen
 We already know the values we want for the keyword and the snippet. Let's review the other fields in the dialog:
 
 - **Name**: An informative description of the combo. This field is optional.
-- **Group**: All combo must belong to exactly one group. Beeftext creates a *Default Group* if no other group exist. You can assign your combo to an existing group or create a new one using the `New` button.
-- **Matching**: The matching mode is an advanced feature of Beeftext. Unless you really know what you are doing, you should set the value to `Strict`. For more information about matching mode, see the [[dedicated wiki page|Matching-mode]].
+- **Group**: All combo must belong to exactly one group. Abbrevio creates a *Default Group* if no other group exist. You can assign your combo to an existing group or create a new one using the `New` button.
+- **Matching**: The matching mode is an advanced feature of Abbrevio. Unless you really know what you are doing, you should set the value to `Strict`. For more information about matching mode, see the [[dedicated wiki page|Matching-mode]].
 
 Once every field is properly filled, click the `OK` button to create the combo.
 
 # Trying our combo
 
-Our combo is ready to use. Let's try it. Open your favorite email client, and type `btem`. You will hear a beep (unless you have disabled it in the *Preferences* dialog), and the keyword will be replaced by the signature snippet.
+Our combo is ready to use. Let's try it. Open your favorite email client, and type `absig`. You will hear a beep (unless you have disabled it in the *Preferences* dialog), and the keyword will be replaced by the signature snippet.
 
 [[/assets/images/ComboSubstitutionExample.gif|alt=Combo substitution example]]
 
@@ -66,5 +66,4 @@ When your collection of combos grows, you will probably not be able to remember 
 
 [[/assets/images/ComboPickerDemo.gif|alt=The combo picker in action]]
 
-You can find more information about the combo picker in the [[dedicated wiki page|The-combo-picker-window]].
-
+You can find more information about the combo picker in the [[dedicated wiki page|The-picker-window]].
