@@ -41,6 +41,4 @@ To enable **loose matching** for a combo, just change the value of the *Matching
 
 [[/assets/images/MatchingComboBox.png|The Matching drop-down menu]]
 
-You can also use the *Combos* menu to change the matching mode for all the selected combos in a single operation.
 
-[[/assets/images/ComboMenuMatchingMode.png|The Matching Mode entry in the Combos menu]]
